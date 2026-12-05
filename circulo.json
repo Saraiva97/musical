@@ -1,0 +1,156 @@
+{
+  "_schema_info": {
+    "descricao": "Configuração do Círculo das Quintas e Treino Auditivo de Tensão (Aba 4 - Círculo).",
+    "campos": {
+      "modes": "Modos disponíveis no seletor da aba Círculo ('practice', 'timed', 'timed_ref')",
+      "circleSlices": "As 12 fatias do círculo das quintas (anel externo maior + anel interno relativo menor)",
+      "harmonicFieldMap": "Mapeamento dos 7 graus do campo harmônico maior e suas funções de tensão ('rest'=Traço, 'move'=Para Baixo, 'tension'=Para Cima)"
+    }
+  },
+  "modes": [
+    {
+      "value": "practice",
+      "label": "Tipo 1: Prática"
+    },
+    {
+      "value": "timed",
+      "label": "Tipo 2: Cronometrado (Acorde no 4)"
+    },
+    {
+      "value": "timed_ref",
+      "label": "Tipo 3: Cronometrado (Tom 1 / Acorde 3)"
+    }
+  ],
+  "circleSlices": [
+    {
+      "noteIdx": 0,
+      "majorMain": "C",
+      "majorSub": "",
+      "minorMain": "Am"
+    },
+    {
+      "noteIdx": 7,
+      "majorMain": "G",
+      "majorSub": "",
+      "minorMain": "Em"
+    },
+    {
+      "noteIdx": 2,
+      "majorMain": "D",
+      "majorSub": "",
+      "minorMain": "Bm"
+    },
+    {
+      "noteIdx": 9,
+      "majorMain": "A",
+      "majorSub": "",
+      "minorMain": "F#m"
+    },
+    {
+      "noteIdx": 4,
+      "majorMain": "E",
+      "majorSub": "",
+      "minorMain": "C#m"
+    },
+    {
+      "noteIdx": 11,
+      "majorMain": "B",
+      "majorSub": "Cb",
+      "minorMain": "G#m"
+    },
+    {
+      "noteIdx": 6,
+      "majorMain": "Gb",
+      "majorSub": "F#",
+      "minorMain": "Ebm"
+    },
+    {
+      "noteIdx": 1,
+      "majorMain": "Db",
+      "majorSub": "C#",
+      "minorMain": "Bbm"
+    },
+    {
+      "noteIdx": 8,
+      "majorMain": "Ab",
+      "majorSub": "",
+      "minorMain": "Fm"
+    },
+    {
+      "noteIdx": 3,
+      "majorMain": "Eb",
+      "majorSub": "",
+      "minorMain": "Cm"
+    },
+    {
+      "noteIdx": 10,
+      "majorMain": "Bb",
+      "majorSub": "",
+      "minorMain": "Gm"
+    },
+    {
+      "noteIdx": 5,
+      "majorMain": "F",
+      "majorSub": "",
+      "minorMain": "Dm"
+    }
+  ],
+  "harmonicFieldMap": [
+    {
+      "ring": "outer",
+      "circleDelta": 0,
+      "type": "7M",
+      "degree": "I7M",
+      "role": "rest",
+      "roleName": "Traço (—) • Repouso / Tônica"
+    },
+    {
+      "ring": "outer",
+      "circleDelta": -1,
+      "type": "7M",
+      "degree": "IV7M",
+      "role": "move",
+      "roleName": "Para Baixo (⬇) • Subdominante"
+    },
+    {
+      "ring": "outer",
+      "circleDelta": 1,
+      "type": "7",
+      "degree": "V7",
+      "role": "tension",
+      "roleName": "Para Cima (⬆) • Dominante / Tensão"
+    },
+    {
+      "ring": "inner",
+      "circleDelta": -1,
+      "type": "m7",
+      "degree": "IIm7",
+      "role": "move",
+      "roleName": "Para Baixo (⬇) • Preparação / Subdominante"
+    },
+    {
+      "ring": "inner",
+      "circleDelta": 0,
+      "type": "m7",
+      "degree": "VIm7",
+      "role": "rest",
+      "roleName": "Traço (—) • Relativa Menor (Repouso)"
+    },
+    {
+      "ring": "inner",
+      "circleDelta": 1,
+      "type": "m7",
+      "degree": "IIIm7",
+      "role": "rest",
+      "roleName": "Traço (—) • Mediante (Repouso)"
+    },
+    {
+      "ring": "inner",
+      "circleDelta": 2,
+      "type": "m7b5",
+      "degree": "VIIm7b5",
+      "role": "tension",
+      "roleName": "Para Cima (⬆) • Sensível / Tensão"
+    }
+  ]
+}
