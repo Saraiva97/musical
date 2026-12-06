@@ -1117,6 +1117,111 @@
       color: #ffffff;
     }
 
+
+    /* =========================================
+       MODO TELA CHEIA (FOCO MOBILE NO PALCO)
+       ========================================= */
+    .btn-fs-toggle {
+      padding: 6px 10px;
+      background: rgba(16, 185, 129, 0.14);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 10px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    body.fs-mode .top-nav {
+      display: none !important;
+    }
+
+    body.fs-mode #trainerPracticeBar,
+    body.fs-mode #earPracticeBar,
+    body.fs-mode .dict-legend,
+    body.fs-mode .beats-hint,
+    body.fs-mode .queue-label {
+      display: none !important;
+    }
+
+    body.fs-mode header {
+      padding: 6px 10px;
+      gap: 5px;
+    }
+
+    body.fs-mode .key-status-bar {
+      padding: 3px 10px;
+      font-size: 0.7rem;
+    }
+
+    body.fs-mode main#stage {
+      padding: 4px 8px;
+      justify-content: space-evenly;
+    }
+
+    body.fs-mode .chord-title {
+      font-size: 3.55rem;
+      height: 3.6rem;
+    }
+
+    body.fs-mode .chord-title.bass-mode {
+      font-size: 2.35rem;
+    }
+
+    body.fs-mode .beat-dot {
+      width: 14px;
+      height: 14px;
+    }
+
+    body.fs-mode .diagram-box {
+      padding: 8px 10px;
+      transform: scale(1.06);
+      margin: 4px 0;
+    }
+
+    body.fs-mode footer {
+      padding: 6px 10px 10px;
+      gap: 6px;
+    }
+
+    body.fs-mode .queue-item {
+      padding: 7px 10px;
+      min-width: 60px;
+    }
+
+    body.fs-mode .queue-item .q-chord {
+      font-size: 0.9rem;
+    }
+
+    body.fs-mode .btn-play {
+      padding: 12px;
+      font-size: 1rem;
+    }
+
+    /* Tela cheia na aba CAGED */
+    body.fs-mode .dict-header {
+      padding: 6px 10px;
+    }
+    body.fs-mode .dict-grid {
+      padding: 8px 10px;
+      gap: 8px;
+    }
+
+    /* Tela cheia na aba Círculo */
+    body.fs-mode .ear-container {
+      padding: 6px 10px 10px;
+      gap: 6px;
+    }
+    body.fs-mode .ear-sub-row {
+      display: none !important;
+    }
+    body.fs-mode .circle-stage svg {
+      transform: scale(1.12);
+    }
+
     .json-status-pill {
       font-size: 0.65rem;
       color: var(--text-secondary);
@@ -1160,8 +1265,9 @@
 
         <select id="progSelect" aria-label="Escolher modelo"></select>
 
-        <button type="button" class="btn-tip" onclick="openTipModal()" title="Entender este modelo">💡 Dica</button>
+        <button type="button" class="btn-tip" onclick="openTipModal()" title="Entender este modelo">💡</button>
         <button type="button" class="btn-icon" onclick="randomizeChallenge()" title="Sortear Tom e Modelo">🎲</button>
+        <button type="button" class="btn-fs-toggle" id="fsBtnTrainer" onclick="toggleFullscreenMode()" title="Modo Tela Cheia">⛶</button>
       </div>
 
       <div class="practice-tracker-bar" id="trainerPracticeBar">
@@ -1260,6 +1366,7 @@
         </select>
 
         <select id="dictTypeSelect" aria-label="Tipo de Acorde"></select>
+        <button type="button" class="btn-fs-toggle" id="fsBtnDict" onclick="toggleFullscreenMode()" title="Modo Tela Cheia">⛶</button>
       </div>
       <div class="dict-legend">
         <span class="legend-item"><span class="legend-dot-root"></span> Tônica (Baixo)</span>
@@ -1280,6 +1387,7 @@
         <div class="row">
           <select id="earModeSelect" aria-label="Tipo de Treino no Círculo"></select>
           <div class="ear-score" id="earScoreBadge">Acertos: 0/0</div>
+          <button type="button" class="btn-fs-toggle" id="fsBtnEar" onclick="toggleFullscreenMode()" title="Modo Tela Cheia">⛶</button>
         </div>
 
         <div class="practice-tracker-bar" id="earPracticeBar">
@@ -3160,6 +3268,46 @@
     }, 1000);
 
     renderDailyPracticeUI();
+
+
+    // =========================================================================
+    // MODO TELA CHEIA (FOCO TOTAL NO CELULAR)
+    // =========================================================================
+    let isFullscreenActive = false;
+
+    function syncFullscreenButtons() {
+      const label = isFullscreenActive ? "✕ Sair" : "⛶";
+      ["fsBtnTrainer", "fsBtnDict", "fsBtnEar"].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.textContent = label;
+      });
+    }
+
+    function toggleFullscreenMode() {
+      isFullscreenActive = !isFullscreenActive;
+      document.body.classList.toggle("fs-mode", isFullscreenActive);
+      syncFullscreenButtons();
+
+      try {
+        if (isFullscreenActive) {
+          if (document.documentElement.requestFullscreen && !document.fullscreenElement) {
+            document.documentElement.requestFullscreen().catch(() => {});
+          }
+        } else {
+          if (document.fullscreenElement && document.exitFullscreen) {
+            document.exitFullscreen().catch(() => {});
+          }
+        }
+      } catch (e) {}
+    }
+
+    document.addEventListener("fullscreenchange", () => {
+      if (!document.fullscreenElement && isFullscreenActive) {
+        isFullscreenActive = false;
+        document.body.classList.remove("fs-mode");
+        syncFullscreenButtons();
+      }
+    });
 
     // Inicializa carregando os 4 arquivos JSON modulares
     loadAllJsonModules();
