@@ -1222,6 +1222,160 @@
       transform: scale(1.12);
     }
 
+
+    /* ================= CORREÇÃO DE LARGURA E ALTURA MOBILE (SEM CORTAR BOTÕES) ================= */
+    .row > select {
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+    .row > button,
+    .row > .ear-score,
+    .row > .bpm-box {
+      flex-shrink: 0;
+    }
+
+    #keySelect {
+      max-width: 96px !important;
+      padding-left: 7px;
+      padding-right: 4px;
+    }
+
+    #progSelect {
+      min-width: 0;
+    }
+
+    .btn-tip, .btn-icon, .btn-fs-toggle {
+      padding: 7px 8px;
+      font-size: 0.76rem;
+    }
+
+    /* Ajuste fino vertical para caber tudo sem cortar a esteira inferior no celular */
+    @media (max-height: 780px) {
+      .top-nav button {
+        padding: 6px 2px;
+        font-size: 0.69rem;
+      }
+      header {
+        padding: 6px 10px;
+        gap: 5px;
+      }
+      .practice-tracker-bar {
+        padding: 4px 8px;
+        gap: 3px;
+      }
+      .week-day-chip {
+        min-height: 23px;
+        padding: 2px 1px;
+        font-size: 0.58rem;
+      }
+      .key-status-bar {
+        padding: 3px 10px;
+        font-size: 0.69rem;
+      }
+      main#stage {
+        padding: 3px 8px;
+      }
+      .badge-func {
+        margin-bottom: 2px;
+        padding: 2px 10px;
+        font-size: 0.63rem;
+      }
+      .chord-title {
+        height: 2.5rem;
+        font-size: 2.45rem;
+      }
+      .chord-title.bass-mode {
+        font-size: 1.85rem;
+      }
+      .chord-degree {
+        margin-top: 1px;
+        margin-bottom: 4px;
+        font-size: 0.72rem;
+      }
+      .beats-wrapper {
+        margin-bottom: 4px;
+        padding: 3px 10px;
+      }
+      .diagram-box {
+        padding: 4px 6px;
+      }
+      .diagram-box svg {
+        max-height: 112px;
+        width: auto;
+      }
+      .voicing-controls {
+        height: 28px;
+      }
+      footer {
+        padding: 5px 10px 8px;
+        gap: 5px;
+      }
+      .queue-item {
+        padding: 4px 7px;
+      }
+      .btn-play {
+        padding: 8px;
+        font-size: 0.86rem;
+      }
+      .btn-ladder {
+        padding: 4px 6px;
+        font-size: 0.66rem;
+      }
+
+      /* Aba Círculo compacta para caber o botão Próximo Desafio inteiro */
+      .ear-container {
+        padding: 6px 10px 8px;
+        gap: 5px;
+      }
+      .ear-controls-top {
+        padding: 6px 8px;
+        gap: 4px;
+      }
+      .circle-stage {
+        min-height: 185px;
+      }
+      .circle-stage svg {
+        width: 210px;
+        height: 210px;
+      }
+      .ear-feedback {
+        min-height: 36px;
+        padding: 5px 10px;
+        font-size: 0.74rem;
+      }
+      .btn-ear-play {
+        padding: 8px 6px;
+        font-size: 0.76rem;
+      }
+      .btn-tension-choice {
+        padding: 6px 4px;
+      }
+      .btn-tension-choice .t-symbol {
+        font-size: 1.15rem;
+      }
+      .btn-next-round, .btn-ear-timed-toggle {
+        padding: 8px;
+        font-size: 0.84rem;
+      }
+    }
+
+    /* Ajustes específicos quando o Modo Tela Cheia (body.fs-mode) estiver ativo */
+    body.fs-mode .key-status-bar {
+      display: none !important;
+    }
+    body.fs-mode .diagram-box {
+      transform: none !important;
+      padding: 6px 8px;
+    }
+    body.fs-mode .diagram-box svg {
+      max-height: 132px;
+    }
+    body.fs-mode .circle-stage svg {
+      transform: none !important;
+      width: 245px;
+      height: 245px;
+    }
+
     .json-status-pill {
       font-size: 0.65rem;
       color: var(--text-secondary);
