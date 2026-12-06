@@ -1,0 +1,1650 @@
+{
+  "_schema_info": {
+    "descricao": "Baixarias e Dedilhados (Aba 2 - Baixaria). Suporta tanto sequências híbridas (dedilhado -> acorde cheio) quanto sequências 100% dedilhadas sem montar acorde.",
+    "tipos_de_passo": {
+      "1_baixaria_para_acorde": "Use 'kind': 'bass' ou 'arp' nos passos preparatórios e finalize o bloco com 'kind': 'chord'. O braço mostra as bolinhas numeradas + prévia pontilhada do acorde e fecha o acorde no último passo.",
+      "2_somente_dedilhado": "Use 'kind': 'bass' (bordões graves) ou 'kind': 'arp' (grave -> agudo) em todos os passos, incluindo 'impliedChord': { 'semi': X, 'type': '...' } em cada passo para agrupar no braço sem nunca montar o acorde cheio."
+    },
+    "campos_opcionais_avancados": {
+      "groupSize": "Quantidade de notas agrupadas no mesmo diagrama para dedilhado puro (padrão = 4)",
+      "string": "Opcional (0=6ª E grave, 1=5ª A, 2=4ª D, 3=3ª G, 4=2ª B, 5=1ª e). Se omitido, o sistema calcula a corda mais ergonômica automaticamente."
+    }
+  },
+  "progressions": {
+    "baixaria_choro": {
+      "shortTitle": "1. Baixaria Clássica",
+      "fullTitle": "Baixaria de Choro/Samba (Bordões -> Acorde)",
+      "tip": "No mesmo desenho do braço, você vê as bolinhas numeradas da baixaria (1, 2, 3...) pulsando no tempo e, já sombreadas, as posições onde os dedos vão fechar o acorde completo no último passo.",
+      "useCase": "Base essencial do violão de 6 e 7 cordas no samba e no choro.",
+      "targetOffset": 0,
+      "targetType": "7M",
+      "defaultBeats": 1,
+      "chords": [
+        {
+          "kind": "bass",
+          "semi": 0,
+          "deg": "1º bordão (Tônica I)",
+          "func": "Baixaria • Caminho p/ VI7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "deg": "2º bordão (7ª Maior)",
+          "func": "Baixaria • Caminho p/ VI7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "deg": "3º bordão (Tônica VI)",
+          "func": "Baixaria • Caminho p/ VI7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "chord",
+          "semi": 9,
+          "type": "7",
+          "deg": "VI7 (Fecha Acorde)",
+          "func": "Acorde • Monta VI7 cheio",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "deg": "1º bordão (5ª do VI)",
+          "func": "Baixaria • Caminho p/ IIm7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 3,
+          "deg": "2º bordão (b5 cromático)",
+          "func": "Baixaria • Caminho p/ IIm7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "deg": "3º bordão (Tônica II)",
+          "func": "Baixaria • Caminho p/ IIm7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "chord",
+          "semi": 2,
+          "type": "m7",
+          "deg": "IIm7 (Fecha Acorde)",
+          "func": "Acorde • Monta IIm7 cheio",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "deg": "1º bordão (Tônica II)",
+          "func": "Baixaria • Caminho p/ V7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "deg": "2º bordão (3ªm do II)",
+          "func": "Baixaria • Caminho p/ V7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 6,
+          "deg": "3º bordão (#4 cromático)",
+          "func": "Baixaria • Caminho p/ V7",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "chord",
+          "semi": 7,
+          "type": "7",
+          "deg": "V7 (Fecha Acorde)",
+          "func": "Acorde • Monta V7 cheio",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "deg": "1º bordão (Tônica V)",
+          "func": "Baixaria • Voltando p/ I",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "deg": "2º bordão (6ª / 2ª do V)",
+          "func": "Baixaria • Voltando p/ I",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "deg": "3º bordão (Sensível -> I)",
+          "func": "Baixaria • Voltando p/ I",
+          "role": "bass",
+          "beats": 1
+        },
+        {
+          "kind": "chord",
+          "semi": 0,
+          "type": "7M",
+          "deg": "I7M (Repouso)",
+          "func": "Acorde • Fecha no I7M",
+          "role": "rest",
+          "beats": 1
+        }
+      ]
+    },
+    "dedilhado_251_bordoes": {
+      "shortTitle": "2. Dedilhado 2-5-1 (Só Bordões)",
+      "fullTitle": "Condução Pura de 2-5-1 nos Bordões (Sem Montar Acorde)",
+      "tip": "Dedilha apenas os pontos nos bordões graves delineando a passagem IIm7 -> V7 -> I7M (em C: Dm7 -> G7 -> C7M), sem precisar montar a fôrma cheia do acorde.",
+      "useCase": "Ideal para frases de ligação entre acordes, contraponto de baixaria e solos graves.",
+      "targetOffset": 0,
+      "targetType": "7M",
+      "defaultBeats": 1,
+      "groupSize": 4,
+      "chords": [
+        {
+          "kind": "bass",
+          "semi": 2,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "1. Tônica do IIm7",
+          "func": "IIm7 • Dedilhado Grave (1/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "2. 3ª menor do IIm7",
+          "func": "IIm7 • Dedilhado Grave (2/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "3. 5ª justa do IIm7",
+          "func": "IIm7 • Dedilhado Grave (3/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "4. 7ª menor -> V7",
+          "func": "IIm7 • Ligação p/ V7 (4/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "1. 3ª Maior do V7",
+          "func": "V7 • Tensão nos Bordões (1/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "2. 5ª justa do V7",
+          "func": "V7 • Tensão nos Bordões (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "3. 7ª menor do V7",
+          "func": "V7 • Tensão nos Bordões (3/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "4. Tônica do V7 -> I",
+          "func": "V7 • Resolução p/ I7M (4/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "1. Tônica do I7M",
+          "func": "I7M • Repouso nos Bordões (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "2. 3ª Maior do I7M",
+          "func": "I7M • Repouso nos Bordões (2/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "3. 5ª justa do I7M",
+          "func": "I7M • Repouso nos Bordões (3/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "4. 7ª Maior (I7M)",
+          "func": "I7M • Fechamento Suave (4/4)",
+          "role": "rest",
+          "beats": 1
+        }
+      ]
+    },
+    "dedilhado_251_melodico": {
+      "shortTitle": "3. Arpejo 2-5-1 (Grave -> Agudo)",
+      "fullTitle": "Arpejo Melódico 2-5-1 Sem Acorde Cheio (IIm7 -> V7 -> I7M)",
+      "tip": "Percorre as cordas graves até as primas agudas delineando o II-V-I (em C: Dm7 -> G7 -> C7M) nota por nota, sem fechar pestanas ou acordes completos.",
+      "useCase": "Desenvolve leitura de arpejos pelo braço do violão e conexão melódica entre os graus.",
+      "targetOffset": 0,
+      "targetType": "7M",
+      "defaultBeats": 1,
+      "groupSize": 4,
+      "chords": [
+        {
+          "kind": "arp",
+          "semi": 2,
+          "type": "m7",
+          "interval": 0,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "1. Tônica (IIm7)",
+          "func": "IIm7 • Arpejo Grave -> Agudo",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 2,
+          "type": "m7",
+          "interval": 3,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "2. 3ª menor (IIm7)",
+          "func": "IIm7 • Arpejo Grave -> Agudo",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 2,
+          "type": "m7",
+          "interval": 7,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "3. 5ª justa (IIm7)",
+          "func": "IIm7 • Arpejo Grave -> Agudo",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 2,
+          "type": "m7",
+          "interval": 10,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "4. 7ª menor (IIm7)",
+          "func": "IIm7 • Prepara V7",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 7,
+          "type": "7",
+          "interval": 0,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "1. Tônica (V7)",
+          "func": "V7 • Arpejo Dominante",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 7,
+          "type": "7",
+          "interval": 4,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "2. 3ª Maior (V7)",
+          "func": "V7 • Arpejo Dominante",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 7,
+          "type": "7",
+          "interval": 7,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "3. 5ª justa (V7)",
+          "func": "V7 • Arpejo Dominante",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 7,
+          "type": "7",
+          "interval": 10,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "4. 7ª menor (V7)",
+          "func": "V7 • Puxa p/ I7M",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 0,
+          "type": "7M",
+          "interval": 0,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "1. Tônica (I7M)",
+          "func": "I7M • Arpejo de Resolução",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 0,
+          "type": "7M",
+          "interval": 4,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "2. 3ª Maior (I7M)",
+          "func": "I7M • Arpejo de Resolução",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 0,
+          "type": "7M",
+          "interval": 7,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "3. 5ª justa (I7M)",
+          "func": "I7M • Arpejo de Resolução",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "arp",
+          "semi": 0,
+          "type": "7M",
+          "interval": 11,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "4. 7ª Maior (I7M)",
+          "func": "I7M • Repouso Final",
+          "role": "rest",
+          "beats": 1
+        }
+      ]
+    },
+    "baixaria_virada_40_notas": {
+      "shortTitle": "4. Baixaria Virada (40 Notas)",
+      "fullTitle": "Baixaria Completa da Virada Cromática (40 Notas nos Bordões)",
+      "tip": "Transpõe para todos os 12 tons a caminhada de 40 notas nos bordões graves (6ª, 5ª e 4ª cordas) percorrendo IIm7, V7, IV7M, IVm7, IIIm7, VI7, IIm7 e V7 com funções harmônicas (T, 3m/3M, 5, 7m/7M, tensões e passagens).",
+      "useCase": "Ideal para dominar condução de baixo em samba, choro e MPB em qualquer tom sem depender de acordes fechados.",
+      "targetOffset": 0,
+      "targetType": "7M",
+      "defaultBeats": 1,
+      "groupSize": 5,
+      "chords": [
+        {
+          "kind": "bass",
+          "semi": 7,
+          "string": 0,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 7,
+            "type": "m7"
+          },
+          "deg": "1/5 • T (IIm7)",
+          "func": "Gm7 • Baixaria (1/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "string": 1,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 7,
+            "type": "m7"
+          },
+          "deg": "2/5 • 5 (IIm7)",
+          "func": "Gm7 • Baixaria (1/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 10,
+          "string": 1,
+          "preferredFret": 1,
+          "impliedChord": {
+            "semi": 7,
+            "type": "m7"
+          },
+          "deg": "3/5 • 3m (IIm7)",
+          "func": "Gm7 • Baixaria (1/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 7,
+            "type": "m7"
+          },
+          "deg": "4/5 • 2 (IIm7)",
+          "func": "Gm7 • Baixaria (1/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 7,
+            "type": "m7"
+          },
+          "deg": "5/5 • 7m (IIm7)",
+          "func": "Gm7 • Baixaria (1/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7"
+          },
+          "deg": "1/5 • T (V7)",
+          "func": "C7 • Baixaria (2/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7"
+          },
+          "deg": "2/5 • 3M (V7)",
+          "func": "C7 • Baixaria (2/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7"
+          },
+          "deg": "3/5 • 7M (V7)",
+          "func": "C7 • Baixaria (2/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7"
+          },
+          "deg": "4/5 • 6 (V7)",
+          "func": "C7 • Baixaria (2/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7"
+          },
+          "deg": "5/5 • 4 (V7)",
+          "func": "C7 • Baixaria (2/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 0,
+          "preferredFret": 1,
+          "impliedChord": {
+            "semi": 5,
+            "type": "7M"
+          },
+          "deg": "1/5 • T (IV7M)",
+          "func": "F7M • Baixaria (3/8)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 5,
+            "type": "7M"
+          },
+          "deg": "2/5 • 5 (IV7M)",
+          "func": "F7M • Baixaria (3/8)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 5,
+            "type": "7M"
+          },
+          "deg": "3/5 • 3M (IV7M)",
+          "func": "F7M • Baixaria (3/8)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 5,
+            "type": "7M"
+          },
+          "deg": "4/5 • 7M (IV7M)",
+          "func": "F7M • Baixaria (3/8)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 5,
+            "type": "7M"
+          },
+          "deg": "5/5 • T (IV7M)",
+          "func": "F7M • Baixaria (3/8)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 0,
+          "preferredFret": 1,
+          "impliedChord": {
+            "semi": 5,
+            "type": "m7"
+          },
+          "deg": "1/5 • T (IVm7)",
+          "func": "Fm7 • Baixaria (4/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 5,
+            "type": "m7"
+          },
+          "deg": "2/5 • 5 (IVm7)",
+          "func": "Fm7 • Baixaria (4/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 5,
+            "type": "m7"
+          },
+          "deg": "3/5 • T (IVm7)",
+          "func": "Fm7 • Baixaria (4/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 3,
+          "string": 2,
+          "preferredFret": 1,
+          "impliedChord": {
+            "semi": 5,
+            "type": "m7"
+          },
+          "deg": "4/5 • 7m (IVm7)",
+          "func": "Fm7 • Baixaria (4/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 8,
+          "string": 0,
+          "preferredFret": 4,
+          "impliedChord": {
+            "semi": 5,
+            "type": "m7"
+          },
+          "deg": "5/5 • 3m (IVm7)",
+          "func": "Fm7 • Baixaria (4/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "string": 0,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 4,
+            "type": "m7"
+          },
+          "deg": "1/5 • 3m (IIIm7)",
+          "func": "Em7 • Baixaria (5/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 0,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 4,
+            "type": "m7"
+          },
+          "deg": "2/5 • T (IIIm7)",
+          "func": "Em7 • Baixaria (5/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 4,
+            "type": "m7"
+          },
+          "deg": "3/5 • 5 (IIIm7)",
+          "func": "Em7 • Baixaria (5/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 4,
+            "type": "m7"
+          },
+          "deg": "4/5 • 4 (IIIm7)",
+          "func": "Em7 • Baixaria (5/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 4,
+            "type": "m7"
+          },
+          "deg": "5/5 • T (IIIm7)",
+          "func": "Em7 • Baixaria (5/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "1/5 • T (VI7)",
+          "func": "A7 • Baixaria (6/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 1,
+          "string": 1,
+          "preferredFret": 4,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "2/5 • 3M (VI7)",
+          "func": "A7 • Baixaria (6/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 10,
+          "string": 1,
+          "preferredFret": 1,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "3/5 • b9 (VI7)",
+          "func": "A7 • Baixaria (6/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "4/5 • T (VI7)",
+          "func": "A7 • Baixaria (6/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "5/5 • b6 (VI7)",
+          "func": "A7 • Baixaria (6/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "1/5 • 5 (IIm7)",
+          "func": "Dm7 • Baixaria (7/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "2/5 • 6 (IIm7)",
+          "func": "Dm7 • Baixaria (7/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "3/5 • 7m (IIm7)",
+          "func": "Dm7 • Baixaria (7/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "string": 2,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "4/5 • T (IIm7)",
+          "func": "Dm7 • Baixaria (7/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "5/5 • 3m (IIm7)",
+          "func": "Dm7 • Baixaria (7/8)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "string": 0,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "1/5 • T (V7)",
+          "func": "G7 • Baixaria (8/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "string": 1,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "2/5 • 5 (V7)",
+          "func": "G7 • Baixaria (8/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "3/5 • 3M (V7)",
+          "func": "G7 • Baixaria (8/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "4/5 • 4 (V7)",
+          "func": "G7 • Baixaria (8/8)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 1,
+          "string": 1,
+          "preferredFret": 4,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "5/5 • #4 (V7)",
+          "func": "G7 • Baixaria (8/8)",
+          "role": "tension",
+          "beats": 1
+        }
+      ]
+    },
+    "baixaria_c7m_bm7b5_e7_am7": {
+      "shortTitle": "5. Baixaria p/ Relativa (20 Notas)",
+      "fullTitle": "Baixaria I7M -> VIIm7(b5) -> III7 -> VIm7 (20 Notas nos Bordões)",
+      "tip": "Transpõe para todos os 12 tons a caminhada de 20 notas nos bordões graves percorrendo I7M -> VIIm7(b5) -> III7 -> VIm7 (em C: C7M -> Bm7(b5) -> E7 -> Am7) com suas respectivas funções harmônicas.",
+      "useCase": "Ideal para conduzir os graves da tônica maior até a relativa menor em samba, choro e MPB em qualquer tom.",
+      "targetOffset": 9,
+      "targetType": "m7",
+      "defaultBeats": 1,
+      "groupSize": 5,
+      "chords": [
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "1/5 • T (I7M)",
+          "func": "C7M • Baixaria (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "2/5 • 3M (I7M)",
+          "func": "C7M • Baixaria (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "3/5 • 6M (I7M)",
+          "func": "C7M • Baixaria (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "4/5 • 7M (I7M)",
+          "func": "C7M • Baixaria (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "5/5 • T (I7M)",
+          "func": "C7M • Baixaria (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 11,
+            "type": "m7b5"
+          },
+          "deg": "1/5 • T (VIIm7b5)",
+          "func": "Bm7(b5) • Baixaria (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 11,
+            "type": "m7b5"
+          },
+          "deg": "2/5 • 5d (VIIm7b5)",
+          "func": "Bm7(b5) • Baixaria (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 11,
+            "type": "m7b5"
+          },
+          "deg": "3/5 • 7m (VIIm7b5)",
+          "func": "Bm7(b5) • Baixaria (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 11,
+            "type": "m7b5"
+          },
+          "deg": "4/5 • 5d (VIIm7b5)",
+          "func": "Bm7(b5) • Baixaria (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 11,
+            "type": "m7b5"
+          },
+          "deg": "5/5 • 4J (VIIm7b5)",
+          "func": "Bm7(b5) • Baixaria (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 0,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 4,
+            "type": "7"
+          },
+          "deg": "1/5 • T (III7)",
+          "func": "E7 • Baixaria (3/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 4,
+            "type": "7"
+          },
+          "deg": "2/5 • 5J (III7)",
+          "func": "E7 • Baixaria (3/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 8,
+          "string": 0,
+          "preferredFret": 4,
+          "impliedChord": {
+            "semi": 4,
+            "type": "7"
+          },
+          "deg": "3/5 • 3M (III7)",
+          "func": "E7 • Baixaria (3/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 0,
+          "preferredFret": 1,
+          "impliedChord": {
+            "semi": 4,
+            "type": "7"
+          },
+          "deg": "4/5 • b9 (III7)",
+          "func": "E7 • Baixaria (3/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 0,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 4,
+            "type": "7"
+          },
+          "deg": "5/5 • T (III7)",
+          "func": "E7 • Baixaria (3/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 0,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 9,
+            "type": "m7"
+          },
+          "deg": "1/5 • 5J (VIm7)",
+          "func": "Am7 • Baixaria (4/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 9,
+            "type": "m7"
+          },
+          "deg": "2/5 • T (VIm7)",
+          "func": "Am7 • Baixaria (4/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 0,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 9,
+            "type": "m7"
+          },
+          "deg": "3/5 • 5J (VIm7)",
+          "func": "Am7 • Baixaria (4/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 9,
+            "type": "m7"
+          },
+          "deg": "4/5 • 3m (VIm7)",
+          "func": "Am7 • Baixaria (4/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 1,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 9,
+            "type": "m7"
+          },
+          "deg": "5/5 • 2M (VIm7)",
+          "func": "Am7 • Baixaria (4/4)",
+          "role": "move",
+          "beats": 1
+        }
+      ]
+    },
+    "baixaria_medio_grave_251": {
+      "shortTitle": "6. Médio Grave (I - VI7 - IIm - V7)",
+      "fullTitle": "Baixaria no Médio Grave (I7M -> VI7 -> IIm7 -> V7 • 20 Notas)",
+      "tip": "Explora a região médio-grave nas cordas 5 (A), 4 (D) e 3 (G) percorrendo o quadradinho I7M -> VI7 -> IIm7 -> V7 (em C: C7M -> A7 -> Dm7 -> G7) com extensões como b9 e 13M, transposto para todos os 12 tons.",
+      "useCase": "Ótimo para preenchimento harmônico-melódico no meio do braço sem embolar com o contrabaixo.",
+      "targetOffset": 0,
+      "targetType": "7M",
+      "defaultBeats": 1,
+      "groupSize": 5,
+      "chords": [
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 1,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "1/5 • T (I7M)",
+          "func": "C7M • Médio Grave (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "2/5 • 3M (I7M)",
+          "func": "C7M • Médio Grave (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "string": 2,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "3/5 • 5J (I7M)",
+          "func": "C7M • Médio Grave (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "4/5 • 3M (I7M)",
+          "func": "C7M • Médio Grave (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 3,
+          "preferredFret": 4,
+          "impliedChord": {
+            "semi": 0,
+            "type": "7M"
+          },
+          "deg": "5/5 • 7M (I7M)",
+          "func": "C7M • Médio Grave (1/4)",
+          "role": "rest",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 1,
+          "preferredFret": 0,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "1/5 • T (VI7)",
+          "func": "A7 • Médio Grave (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "2/5 • 5J (VI7)",
+          "func": "A7 • Médio Grave (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "string": 2,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "3/5 • 7m (VI7)",
+          "func": "A7 • Médio Grave (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "4/5 • 5J (VI7)",
+          "func": "A7 • Médio Grave (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 10,
+          "string": 3,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 9,
+            "type": "7"
+          },
+          "deg": "5/5 • b9 (VI7)",
+          "func": "A7 • Médio Grave (2/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 2,
+          "string": 1,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "1/5 • T (IIm7)",
+          "func": "Dm7 • Médio Grave (3/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "2/5 • 3m (IIm7)",
+          "func": "Dm7 • Médio Grave (3/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 9,
+          "string": 2,
+          "preferredFret": 7,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "3/5 • 5J (IIm7)",
+          "func": "Dm7 • Médio Grave (3/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "4/5 • 3m (IIm7)",
+          "func": "Dm7 • Médio Grave (3/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 0,
+          "string": 3,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 2,
+            "type": "m7"
+          },
+          "deg": "5/5 • 7m (IIm7)",
+          "func": "Dm7 • Médio Grave (3/4)",
+          "role": "move",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 7,
+          "string": 2,
+          "preferredFret": 5,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "1/5 • T (V7)",
+          "func": "G7 • Médio Grave (4/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 11,
+          "string": 3,
+          "preferredFret": 4,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "2/5 • 3M (V7)",
+          "func": "G7 • Médio Grave (4/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "3/5 • 13M (V7)",
+          "func": "G7 • Médio Grave (4/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 5,
+          "string": 2,
+          "preferredFret": 3,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "4/5 • 7m (V7)",
+          "func": "G7 • Médio Grave (4/4)",
+          "role": "tension",
+          "beats": 1
+        },
+        {
+          "kind": "bass",
+          "semi": 4,
+          "string": 2,
+          "preferredFret": 2,
+          "impliedChord": {
+            "semi": 7,
+            "type": "7"
+          },
+          "deg": "5/5 • 13M (V7)",
+          "func": "G7 • Médio Grave (4/4)",
+          "role": "tension",
+          "beats": 1
+        }
+      ]
+    }
+  }
+}

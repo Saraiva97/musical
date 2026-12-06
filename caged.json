@@ -1,0 +1,9939 @@
+{
+  "_schema_info": {
+    "descricao": "Catálogo de Montagens de Acordes (Aba 3 - CAGED, Samba, Pagode e Formas Naturais).",
+    "como_adicionar_novos_acordes": {
+      "openChords": "Para adicionar uma montagem específica de um acorde (ex: 'C7M', 'G7(9)', 'Dm7(9)'), adicione uma chave em 'openChords' (ou em 'customVoicings' como lista de várias formas para o mesmo acorde). O array 'frets' segue [6ª E, 5ª A, 4ª D, 3ª G, 2ª B, 1ª e], usando número da casa ou 'x' para corda abafada, e 'bassStr' de 0 (6ª) a 5 (1ª).",
+      "movableLibrary": "Para adicionar novos desenhos móveis transportáveis automaticamente para os 12 tons, adicione um objeto na categoria correspondente ('7M', 'm7', '7', 'm7b5', 'dim' ou nova categoria). 'rootStr' é a corda da tônica (6, 5 ou 4) e 'offsets' são as casas relativas à tônica.",
+      "chordTypes": "Lista de tipos exibidos no seletor do dicionário CAGED."
+    }
+  },
+  "chordTypes": [
+    {
+      "value": "7M",
+      "label": "7M (Maior c/ 7ª Maior)"
+    },
+    {
+      "value": "m7",
+      "label": "m7 (Menor c/ 7ª)"
+    },
+    {
+      "value": "7",
+      "label": "7 (Dominante)"
+    },
+    {
+      "value": "m7b5",
+      "label": "m7b5 (Meio-Diminuto)"
+    },
+    {
+      "value": "dim",
+      "label": "dim (Diminuto)"
+    },
+    {
+      "value": "9",
+      "label": "9 (Maior c/ 9ª)"
+    },
+    {
+      "value": "maj",
+      "label": "Maior (Tríade)"
+    },
+    {
+      "value": "aug5",
+      "label": "Quinta Aumentada (#5)"
+    },
+    {
+      "value": "sus4",
+      "label": "Com Quarta (4)"
+    },
+    {
+      "value": "sus4aug5",
+      "label": "4 e #5"
+    },
+    {
+      "value": "add5",
+      "label": "Com Quinta (5)"
+    },
+    {
+      "value": "6",
+      "label": "Com Sexta (6)"
+    },
+    {
+      "value": "7aug5",
+      "label": "7 e #5"
+    },
+    {
+      "value": "9aug5",
+      "label": "9 e #5"
+    },
+    {
+      "value": "11",
+      "label": "Décima Primeira (11)"
+    },
+    {
+      "value": "13",
+      "label": "Décima Terceira (13)"
+    },
+    {
+      "value": "m",
+      "label": "Menor (m)"
+    },
+    {
+      "value": "maug5",
+      "label": "Menor #5 (m#5)"
+    },
+    {
+      "value": "msus4",
+      "label": "Menor c/ 4 (m4)"
+    },
+    {
+      "value": "madd5",
+      "label": "Menor c/ 5 (m5)"
+    },
+    {
+      "value": "m6",
+      "label": "Menor c/ 6 (m6)"
+    },
+    {
+      "value": "m7aug5",
+      "label": "m7 e #5"
+    },
+    {
+      "value": "m9",
+      "label": "Menor c/ 9 (m9)"
+    }
+  ],
+  "formulas": {
+    "7M": [
+      0,
+      4,
+      7,
+      11
+    ],
+    "m7": [
+      0,
+      3,
+      7,
+      10
+    ],
+    "7": [
+      0,
+      4,
+      7,
+      10
+    ],
+    "m7b5": [
+      0,
+      3,
+      6,
+      10
+    ],
+    "dim": [
+      0,
+      3,
+      6
+    ],
+    "9": [
+      0,
+      2,
+      4,
+      7,
+      10,
+      11
+    ],
+    "maj": [
+      0,
+      4,
+      7
+    ],
+    "aug5": [
+      0,
+      4,
+      8
+    ],
+    "sus4": [
+      0,
+      5,
+      7
+    ],
+    "sus4aug5": [
+      0,
+      5,
+      8
+    ],
+    "add5": [
+      0,
+      4,
+      7
+    ],
+    "6": [
+      0,
+      4,
+      7,
+      9
+    ],
+    "7aug5": [
+      0,
+      4,
+      8,
+      10
+    ],
+    "9aug5": [
+      0,
+      2,
+      4,
+      8,
+      10
+    ],
+    "11": [
+      0,
+      4,
+      5,
+      7,
+      10,
+      2
+    ],
+    "13": [
+      0,
+      4,
+      7,
+      9,
+      10,
+      2
+    ],
+    "m": [
+      0,
+      3,
+      7
+    ],
+    "maug5": [
+      0,
+      3,
+      8
+    ],
+    "msus4": [
+      0,
+      5,
+      7
+    ],
+    "madd5": [
+      0,
+      3,
+      7
+    ],
+    "m6": [
+      0,
+      3,
+      7,
+      9
+    ],
+    "m7aug5": [
+      0,
+      3,
+      8,
+      10
+    ],
+    "m9": [
+      0,
+      2,
+      3,
+      7,
+      10
+    ]
+  },
+  "openChords": {
+    "C7M": [
+      {
+        "name": "Natural Aberto (C)",
+        "desc": "Baixo na 5ª (C) • Cordas soltas",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "D7M": [
+      {
+        "name": "Natural Aberto (D)",
+        "desc": "Baixo na 4ª (D) • Pestaninha c.2",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          0,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "E7M": [
+      {
+        "name": "Natural Aberto (E)",
+        "desc": "Baixo na 6ª (E) • Bordão solto",
+        "bassStr": 0,
+        "frets": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "F7M": [
+      {
+        "name": "Natural Aberto (F)",
+        "desc": "Baixo na 4ª (F) • Sem pestana",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "G7M": [
+      {
+        "name": "Natural Aberto (G)",
+        "desc": "Baixo na 6ª (G) • Leve e aberto",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "A7M": [
+      {
+        "name": "Natural Aberto (A)",
+        "desc": "Baixo na 5ª (A) • Lá solto",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          0,
+          2,
+          1,
+          2,
+          0
+        ]
+      }
+    ],
+    "Am7": [
+      {
+        "name": "Natural Aberto (Am)",
+        "desc": "Baixo na 5ª (A) • Super leve",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "Bm7": [
+      {
+        "name": "Natural (Modelo Bm)",
+        "desc": "Baixo na 5ª (B) • 2ª a 4ª casa",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          2,
+          4,
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "Dm7": [
+      {
+        "name": "Natural Aberto (Dm)",
+        "desc": "Baixo na 4ª (D) • Ré solto",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          0,
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "Em7": [
+      {
+        "name": "Natural Aberto (Em)",
+        "desc": "Baixo na 6ª (E) • Um dedo só",
+        "bassStr": 0,
+        "frets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "C7": [
+      {
+        "name": "Natural Aberto (C)",
+        "desc": "Baixo na 5ª (C) • Clássico c/ 7ª",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    ],
+    "D7": [
+      {
+        "name": "Natural Aberto (D)",
+        "desc": "Baixo na 4ª (D) • Triângulo",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          0,
+          2,
+          1,
+          2
+        ]
+      }
+    ],
+    "E7": [
+      {
+        "name": "Natural Aberto (E)",
+        "desc": "Baixo na 6ª (E) • Dois dedos",
+        "bassStr": 0,
+        "frets": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "G7": [
+      {
+        "name": "Natural Aberto (G)",
+        "desc": "Baixo na 6ª (G) • Clássico",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "A7": [
+      {
+        "name": "Natural Aberto (A)",
+        "desc": "Baixo na 5ª (A) • Dois dedos",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "B7": [
+      {
+        "name": "Natural Aberto (B)",
+        "desc": "Baixo na 5ª (B) • Clássico Samba",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          2,
+          1,
+          2,
+          0,
+          2
+        ]
+      }
+    ],
+    "Bm7b5": [
+      {
+        "name": "Natural (Modelo Bm)",
+        "desc": "Baixo na 5ª (B) • 2ª a 3ª casa",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          2,
+          3,
+          2,
+          3,
+          "x"
+        ]
+      }
+    ],
+    "Em7b5": [
+      {
+        "name": "Natural Aberto (Em)",
+        "desc": "Baixo na 6ª (E) • Bordão solto",
+        "bassStr": 0,
+        "frets": [
+          0,
+          1,
+          0,
+          0,
+          3,
+          0
+        ]
+      }
+    ],
+    "C": [
+      {
+        "name": "PDF Shape 1 (1ª região)",
+        "desc": "Dó Maior • 1º shape do PDF (pág. 1)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª região c/ 4)",
+        "desc": "Dó Maior • 2º shape do PDF (pág. 1)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Variação 1ª reg)",
+        "desc": "Dó Maior • 3º shape do PDF (pág. 1)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª casa)",
+        "desc": "Dó Maior • 4º shape do PDF (pág. 1)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          5,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª à 8ª casa)",
+        "desc": "Dó Maior • 5º shape do PDF (pág. 1)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          5,
+          5,
+          5,
+          8
+        ]
+      }
+    ],
+    "C9": [
+      {
+        "name": "PDF Shape 1 (3ª casa)",
+        "desc": "Dó Maior c/ 9ª • 1º shape (pág. 19)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª a 3ª casa)",
+        "desc": "Dó Maior c/ 9ª • 2º shape (pág. 19)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          3,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 3ª casa)",
+        "desc": "Dó Maior c/ 9ª • 3º shape (pág. 19)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "Dó Maior c/ 9ª • 4º shape (pág. 19)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          3,
+          5,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "Dó Maior c/ 9ª • 5º shape (pág. 19)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          7,
+          7,
+          8,
+          8
+        ]
+      }
+    ],
+    "Cdim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Caug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Csus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Csus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "C6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "C7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "C9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "C11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "C13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cm": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          5,
+          4,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          6,
+          5,
+          5,
+          4,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          5,
+          3,
+          4,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          10,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    ],
+    "Cmaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cmsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cmadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cm6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cm7": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cm7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Cm9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "D": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª pos c/ 4º)",
+        "desc": "PDF • PDF Shape 2 (1ª pos c/ 4º)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          3,
+          3,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Região grave)",
+        "desc": "PDF • PDF Shape 3 (Região grave)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          4,
+          4,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 4 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          7,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 5 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          7,
+          7,
+          7,
+          10
+        ]
+      }
+    ],
+    "Ddim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Daug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dsus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "D6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "D7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "D9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª/3ª casa)",
+        "desc": "PDF • PDF Shape 2 (2ª/3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          5,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª casa)",
+        "desc": "PDF • PDF Shape 3 (3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "PDF • PDF Shape 4 (3ª a 5ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          5,
+          7,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "PDF • PDF Shape 5 (5ª a 8ª casa)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          9,
+          9,
+          10,
+          10
+        ]
+      }
+    ],
+    "D9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "D11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "D13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dm": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          7,
+          6,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          8,
+          7,
+          7,
+          6,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          7,
+          5,
+          6,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          12,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    ],
+    "Dmaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dmsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dmadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dm6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dm7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Dm9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "E": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª pos c/ 4º)",
+        "desc": "PDF • PDF Shape 2 (1ª pos c/ 4º)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          5,
+          5,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Região grave)",
+        "desc": "PDF • PDF Shape 3 (Região grave)",
+        "bassStr": 0,
+        "frets": [
+          6,
+          6,
+          6,
+          5,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 4 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          9,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 5 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          9,
+          9,
+          9,
+          12
+        ]
+      }
+    ],
+    "Edim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Eaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Esus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Esus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Eadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "E6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "E7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "E9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          7,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª/3ª casa)",
+        "desc": "PDF • PDF Shape 2 (2ª/3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          7,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª casa)",
+        "desc": "PDF • PDF Shape 3 (3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "PDF • PDF Shape 4 (3ª a 5ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          9,
+          7,
+          9,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "PDF • PDF Shape 5 (5ª a 8ª casa)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          11,
+          11,
+          12,
+          12
+        ]
+      }
+    ],
+    "E9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "E11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "E13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Em": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          5,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          9,
+          8,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          10,
+          9,
+          9,
+          8,
+          12
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          9,
+          7,
+          8,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          14,
+          12,
+          12,
+          12,
+          12
+        ]
+      }
+    ],
+    "Emaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Emsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Emadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Em6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Em7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Em9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "F": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª pos c/ 4º)",
+        "desc": "PDF • PDF Shape 2 (1ª pos c/ 4º)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Região grave)",
+        "desc": "PDF • PDF Shape 3 (Região grave)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          2,
+          2,
+          1,
+          7,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 4 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          5,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 5 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          5,
+          5,
+          5,
+          8
+        ]
+      }
+    ],
+    "Fdim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Faug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fsus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "F6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "F7": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "F7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "F9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª/3ª casa)",
+        "desc": "PDF • PDF Shape 2 (2ª/3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          3,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª casa)",
+        "desc": "PDF • PDF Shape 3 (3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "PDF • PDF Shape 4 (3ª a 5ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          3,
+          5,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "PDF • PDF Shape 5 (5ª a 8ª casa)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          7,
+          7,
+          8,
+          8
+        ]
+      }
+    ],
+    "F9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "F11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "F13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fm": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          5,
+          4,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          6,
+          5,
+          5,
+          4,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          5,
+          3,
+          4,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          10,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    ],
+    "Fmaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fmsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fmadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fm6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fm7": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fm7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "Fm9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          2,
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          3,
+          2,
+          7,
+          7,
+          7,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          3,
+          5,
+          3,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          8,
+          7,
+          8,
+          5,
+          5,
+          5
+        ]
+      }
+    ],
+    "G": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª pos c/ 4º)",
+        "desc": "PDF • PDF Shape 2 (1ª pos c/ 4º)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          8,
+          3,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Região grave)",
+        "desc": "PDF • PDF Shape 3 (Região grave)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          4,
+          4,
+          3,
+          9,
+          9
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 4 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          7,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 5 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          7,
+          7,
+          7,
+          10
+        ]
+      }
+    ],
+    "Gdim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gsus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "G6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "G7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "G9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª/3ª casa)",
+        "desc": "PDF • PDF Shape 2 (2ª/3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          5,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª casa)",
+        "desc": "PDF • PDF Shape 3 (3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "PDF • PDF Shape 4 (3ª a 5ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          5,
+          7,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "PDF • PDF Shape 5 (5ª a 8ª casa)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          9,
+          9,
+          10,
+          10
+        ]
+      }
+    ],
+    "G9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "G11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "G13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gm": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          7,
+          6,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          8,
+          7,
+          7,
+          6,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          7,
+          5,
+          6,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          12,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    ],
+    "Gmaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gmsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gmadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gm6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gm7": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gm7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "Gm9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          4,
+          5,
+          3,
+          8
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          5,
+          4,
+          9,
+          9,
+          9,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          5,
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          10,
+          9,
+          10,
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "A": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª pos c/ 4º)",
+        "desc": "PDF • PDF Shape 2 (1ª pos c/ 4º)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          10,
+          5,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Região grave)",
+        "desc": "PDF • PDF Shape 3 (Região grave)",
+        "bassStr": 0,
+        "frets": [
+          11,
+          6,
+          6,
+          5,
+          11,
+          11
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 4 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          9,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 5 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          9,
+          9,
+          9,
+          12
+        ]
+      }
+    ],
+    "Adim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Aaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Asus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Asus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Aadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "A6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "A7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "A9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          7,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª/3ª casa)",
+        "desc": "PDF • PDF Shape 2 (2ª/3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          7,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª casa)",
+        "desc": "PDF • PDF Shape 3 (3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "PDF • PDF Shape 4 (3ª a 5ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          9,
+          7,
+          9,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "PDF • PDF Shape 5 (5ª a 8ª casa)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          11,
+          11,
+          12,
+          12
+        ]
+      }
+    ],
+    "A9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "A11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "A13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Am": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          5,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          9,
+          8,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          10,
+          9,
+          9,
+          8,
+          12
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          9,
+          7,
+          8,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          14,
+          12,
+          12,
+          12,
+          12
+        ]
+      }
+    ],
+    "Amaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Amsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Amadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Am6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Am7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Am9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          6,
+          7,
+          5,
+          10
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          7,
+          6,
+          11,
+          11,
+          11,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          7,
+          9,
+          7,
+          9,
+          7
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          12,
+          11,
+          12,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "B": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (1ª pos c/ 4º)",
+        "desc": "PDF • PDF Shape 2 (1ª pos c/ 4º)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Região grave)",
+        "desc": "PDF • PDF Shape 3 (Região grave)",
+        "bassStr": 0,
+        "frets": [
+          1,
+          3,
+          3,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 4 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          6,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 5 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          6,
+          6,
+          6,
+          9
+        ]
+      }
+    ],
+    "Bdim": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Baug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bsus4aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Badd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "B6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "B7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "B9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          4,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª/3ª casa)",
+        "desc": "PDF • PDF Shape 2 (2ª/3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          4,
+          "x"
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª casa)",
+        "desc": "PDF • PDF Shape 3 (3ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (3ª a 5ª casa)",
+        "desc": "PDF • PDF Shape 4 (3ª a 5ª casa)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          6,
+          4,
+          6,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª a 8ª casa)",
+        "desc": "PDF • PDF Shape 5 (5ª a 8ª casa)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          8,
+          8,
+          9,
+          9
+        ]
+      }
+    ],
+    "B9aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "B11": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "B13": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bm": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (Pestana 3ª)",
+        "desc": "PDF • PDF Shape 2 (Pestana 3ª)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          6,
+          5,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (Pestana 8ª)",
+        "desc": "PDF • PDF Shape 3 (Pestana 8ª)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          7,
+          6,
+          6,
+          5,
+          9
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (Região média)",
+        "desc": "PDF • PDF Shape 4 (Região média)",
+        "bassStr": 2,
+        "frets": [
+          "x",
+          "x",
+          6,
+          4,
+          5,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (Região aguda)",
+        "desc": "PDF • PDF Shape 5 (Região aguda)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          11,
+          9,
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "Bmaug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bmsus4": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bmadd5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bm6": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bm7aug5": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ],
+    "Bm9": [
+      {
+        "name": "PDF Shape 1 (1ª posição)",
+        "desc": "PDF • PDF Shape 1 (1ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 2 (2ª posição)",
+        "desc": "PDF • PDF Shape 2 (2ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          3,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "PDF Shape 3 (3ª posição)",
+        "desc": "PDF • PDF Shape 3 (3ª posição)",
+        "bassStr": 0,
+        "frets": [
+          4,
+          3,
+          1,
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 4 (4ª posição)",
+        "desc": "PDF • PDF Shape 4 (4ª posição)",
+        "bassStr": 1,
+        "frets": [
+          "x",
+          4,
+          6,
+          4,
+          6,
+          4
+        ]
+      },
+      {
+        "name": "PDF Shape 5 (5ª posição)",
+        "desc": "PDF • PDF Shape 5 (5ª posição)",
+        "bassStr": 0,
+        "frets": [
+          9,
+          8,
+          9,
+          6,
+          6,
+          6
+        ]
+      }
+    ]
+  },
+  "movableLibrary": {
+    "7M": [
+      {
+        "name": "Samba / Pagode (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Cordas 4-3-2",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          "x",
+          1,
+          1,
+          0,
+          "x"
+        ]
+      },
+      {
+        "name": "CAGED Modelo A (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Pestana Pagode",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          2,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "CAGED Modelo C (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Forma de C7M",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          -1,
+          -3,
+          -3,
+          -3
+        ]
+      },
+      {
+        "name": "CAGED Modelo D (Baixo 4ª)",
+        "desc": "Tônica na 4ª (D) • Agudo / Cavaco",
+        "rootStr": 4,
+        "offsets": [
+          "x",
+          "x",
+          0,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "m7": [
+      {
+        "name": "Samba / Pagode (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Bloco na casa",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          "x",
+          0,
+          0,
+          0,
+          "x"
+        ]
+      },
+      {
+        "name": "CAGED Modelo Am (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Pestana clássica",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "CAGED Modelo Em (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Pestana cheia",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "CAGED Modelo Dm (Baixo 4ª)",
+        "desc": "Tônica na 4ª (D) • Agudo / Cavaco",
+        "rootStr": 4,
+        "offsets": [
+          "x",
+          "x",
+          0,
+          2,
+          1,
+          1
+        ]
+      }
+    ],
+    "7": [
+      {
+        "name": "Samba / Pagode (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Preparação Samba",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          "x",
+          0,
+          1,
+          0,
+          "x"
+        ]
+      },
+      {
+        "name": "CAGED Modelo A7 (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Pestana Pagode",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "CAGED Modelo C7 (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Forma de C7",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          -1,
+          0,
+          -2,
+          "x"
+        ]
+      },
+      {
+        "name": "CAGED Modelo E7 (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Pestana cheia",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "m7b5": [
+      {
+        "name": "Samba / MPB (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Meio-diminuto",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          1,
+          0,
+          1,
+          "x"
+        ]
+      },
+      {
+        "name": "Samba / MPB (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Polegar na 6ª",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          "x",
+          0,
+          0,
+          -1,
+          "x"
+        ]
+      },
+      {
+        "name": "CAGED Agudo (Baixo 4ª)",
+        "desc": "Tônica na 4ª (D) • Cordas agudas",
+        "rootStr": 4,
+        "offsets": [
+          "x",
+          "x",
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "dim": [
+      {
+        "name": "Diminuto Samba (Baixo 6ª)",
+        "desc": "Tônica na 6ª (E) • Passagem grave",
+        "rootStr": 6,
+        "offsets": [
+          0,
+          "x",
+          -1,
+          0,
+          -1,
+          "x"
+        ]
+      },
+      {
+        "name": "Diminuto Samba (Baixo 5ª)",
+        "desc": "Tônica na 5ª (A) • Passagem média",
+        "rootStr": 5,
+        "offsets": [
+          "x",
+          0,
+          1,
+          -1,
+          1,
+          "x"
+        ]
+      },
+      {
+        "name": "Diminuto Cavaco (Baixo 4ª)",
+        "desc": "Tônica na 4ª (D) • Cordas 4-3-2-1",
+        "rootStr": 4,
+        "offsets": [
+          "x",
+          "x",
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ]
+  }
+}
